@@ -39,3 +39,7 @@ El código Python está compuesto por la clase **Wspra1** la cual contiene los m
 * wspra1.py: Clase principal con los métodos para la generación del conjunto de datos
 * chromedriver.exe: Driver navegador Chrome usado por la funciones de Selenium en la generación de los datos
 * precios.csv: Conjunto de datos generados
+
+## Autores:
+Leandro Pájaro Fuentes
+Edilson Vicente
