@@ -30,7 +30,7 @@ Los datos obtenidos corresponden al intervalo de fechas comprendidas entre enero
 ## Representación gráfica
 
 A continuación, se presenta una descripción grafica del proyecto y el conjunto de datos que se obtuvo.
-
+![Esquema del proyecto](https://github.com/lpajarof/wscrapingpra1/blob/main/Esquema.jpg)
 ## Descripción de código fuente
 
 El código Python está compuesto por la clase **Wspra1** la cual contiene los métodos para la realización del proceso de web scraping y la generación del conjunto de datos "precios.csv". Se han utilizado las librerías Selenium, Beautifulsoap para el proceso de generación de datos y exploración de documento HTML a partir del cual se genera un Dataframe con los datos de alimentos y precios
