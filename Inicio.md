@@ -27,6 +27,10 @@ El conjunto de datos obtenidos del sitio web de CORABASTOS en la sección [https
 **Corriente**: Precio del producto en categoría corriente
 Los datos obtenidos corresponden al intervalo de fechas comprendidas entre enero de 2016 y diciembre de 2021 y consta de 1694 registros.
 
+**DOI Dataset**
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6433329.svg)](https://doi.org/10.5281/zenodo.6433329)
+
 ## Representación gráfica
 
 A continuación, se presenta una descripción grafica del proyecto y el conjunto de datos que se obtuvo.
